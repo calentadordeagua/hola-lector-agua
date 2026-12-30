@@ -27,9 +27,9 @@ export default function Year1Page() {
         return rest;
     };
 
-    const lightVolumes = accurateVolumes.map(stripContent);
-    const lightShortStories = shortStories.map(stripContent);
-
+    const lightVolumes = volumes.map(getVolumePreview);
+    const lightShortStories = shortStories.map(getVolumePreview);
+    
     return (
         <Year1Client volumes={lightVolumes} shortStories={lightShortStories} />
     );
