@@ -10,8 +10,8 @@ export default function Year2Page() {
         return rest;
     };
 
-    const lightVolumes = volumes.map(stripContent);
-    const lightShortStories = shortStories.map(stripContent);
+    const lightVolumes = volumes.map(getVolumePreview);
+    const lightShortStories = shortStories.map(getVolumePreview);
 
     return (
         <Year2Client volumes={lightVolumes} shortStories={lightShortStories} />
